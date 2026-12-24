@@ -1,3 +1,8 @@
+**Live demo:** https://springboot-server-8fh0.onrender.com
+(Swagger UI)
+
+> Hosted on a free tier, so the first request may take about a minute.
+
 # SpringBoot Task Managing Server
 
 A small REST API for managing a to-do list, built with Spring Boot. It is a learning project that covers a layered architecture, request validation, centralized error handling, persistence with Spring Data JPA, and web-layer tests.
